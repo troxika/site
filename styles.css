@@ -1,0 +1,76 @@
+.тело {
+
+    margin: 0px;
+}
+
+.картинка {
+    width: 70%;
+}
+.paragraphcolor
+{
+    background-color: #FFA500;
+}
+.wordcolor
+{
+    background-color: #65a89d;
+}
+.bcgcolor
+{
+    background-color: #ffffff;
+}
+.paragraphwborder
+{
+    background-color: #FFA500;
+    border: 2px solid rgb(42, 47, 97); padding: 2%; margin: 0px;
+}
+.spcs
+{
+    background: gold;
+    color: white;
+    width: 50px
+}
+.светофор-красный{
+    background-color: red; height: 50px;
+}
+.светофор-желтый{
+    background-color: yellow; height: 50px;
+}
+.светофор-зеленый{
+    background-color: green; height: 50px;
+}
+.tb{
+    border: 2px solid rgb(148 148 148);
+    font-family: sans-serif; 
+    font-size: 0.8rem;
+    letter-spacing: bold;
+}
+.td,
+th{
+    border: 1px solid rgb(168 168 168);
+    padding: 8px 10px;
+}
+.programm{
+    background-color: rgb(58, 133, 58);
+    padding: 8px 10px;
+}
+.lefttorignht{
+    direction: rtl;
+    unicode-bidi: bidi-override;
+}
+.uli{
+    list-style-type: kannada;
+}
+.imglist{
+    list-style-image: url("images/Безымянный.png");
+}
+ol.списокпродуктов
+{
+    padding-left: 0px;
+list-style-type: none;
+counter-reset: number -1;
+}
+ol.списокпродуктов li::before{
+    padding: 0;
+    content: counter(number) ")";
+    counter-increment: number 2;
+}
